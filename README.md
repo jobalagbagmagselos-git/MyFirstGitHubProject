@@ -8,4 +8,4 @@ Technologies used:
 Author:
 Joemari De gracia
  My learning Expierence
- I learned to create a repositoryon GITHUB.
+ I learned to create a repository on GITHUB.
